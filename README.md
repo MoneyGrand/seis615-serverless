@@ -10,7 +10,7 @@ Customer (browser / curl)
 Amazon API Gateway (HTTP API: cafe-sl-api, $default stage)
         │  Lambda proxy integration (payload v2.0)
         ▼
-AWS Lambda (Event Function: cafe-sl-app, Python 3.13)
+AWS Lambda (Event Function: cafe-sl-app, Python 3.14)
         │  boto3 (IAM role cafe-sl-lambda-role)
         ▼
 Amazon DynamoDB (cafe-sl-products, cafe-sl-orders, on-demand)
@@ -81,7 +81,7 @@ Design notes:
 | Setting | Value |
 |---|---|
 | Function type | Event Function |
-| Runtime / handler | Python 3.13 / `lambda_function.lambda_handler` |
+| Runtime / handler | Python 3.14 (console build; Kiro build used 3.13) / `lambda_function.lambda_handler` |
 | Memory / timeout | 256 MB / 10 seconds |
 | Execution role | `cafe-sl-lambda-role` = `AWSLambdaBasicExecutionRole` + inline `cafe-sl-dynamodb-access` |
 | VPC / Function URL | None (API Gateway is the only entry point) |
