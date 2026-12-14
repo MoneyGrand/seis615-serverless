@@ -1,0 +1,247 @@
+{
+  "cafe-sl-kiro-products": [
+    {
+      "PutRequest": {
+        "Item": {
+          "product_id": {
+            "N": "1"
+          },
+          "product_name": {
+            "S": "Croissant"
+          },
+          "description": {
+            "S": "Fresh, buttery and fluffy... Simply delicious!"
+          },
+          "price": {
+            "N": "1.50"
+          },
+          "product_group": {
+            "S": "Pastries"
+          },
+          "product_group_number": {
+            "N": "1"
+          },
+          "image_url": {
+            "S": "images/Croissants.jpg"
+          }
+        }
+      }
+    },
+    {
+      "PutRequest": {
+        "Item": {
+          "product_id": {
+            "N": "2"
+          },
+          "product_name": {
+            "S": "Donut"
+          },
+          "description": {
+            "S": "We have more than half-a-dozen flavors!"
+          },
+          "price": {
+            "N": "1.00"
+          },
+          "product_group": {
+            "S": "Pastries"
+          },
+          "product_group_number": {
+            "N": "1"
+          },
+          "image_url": {
+            "S": "images/Donuts.jpg"
+          }
+        }
+      }
+    },
+    {
+      "PutRequest": {
+        "Item": {
+          "product_id": {
+            "N": "3"
+          },
+          "product_name": {
+            "S": "Chocolate Chip Cookie"
+          },
+          "description": {
+            "S": "Made with Swiss chocolate with a touch of Madagascar vanilla"
+          },
+          "price": {
+            "N": "2.50"
+          },
+          "product_group": {
+            "S": "Pastries"
+          },
+          "product_group_number": {
+            "N": "1"
+          },
+          "image_url": {
+            "S": "images/Chocolate-Chip-Cookies.jpg"
+          }
+        }
+      }
+    },
+    {
+      "PutRequest": {
+        "Item": {
+          "product_id": {
+            "N": "4"
+          },
+          "product_name": {
+            "S": "Muffin"
+          },
+          "description": {
+            "S": "Banana bread, blueberry, cranberry or apple"
+          },
+          "price": {
+            "N": "3.00"
+          },
+          "product_group": {
+            "S": "Pastries"
+          },
+          "product_group_number": {
+            "N": "1"
+          },
+          "image_url": {
+            "S": "images/Muffins.jpg"
+          }
+        }
+      }
+    },
+    {
+      "PutRequest": {
+        "Item": {
+          "product_id": {
+            "N": "5"
+          },
+          "product_name": {
+            "S": "Strawberry Blueberry Tart"
+          },
+          "description": {
+            "S": "Bursting with the taste and aroma of fresh fruit"
+          },
+          "price": {
+            "N": "3.50"
+          },
+          "product_group": {
+            "S": "Pastries"
+          },
+          "product_group_number": {
+            "N": "1"
+          },
+          "image_url": {
+            "S": "images/Strawberry-Blueberry-Tarts.jpg"
+          }
+        }
+      }
+    },
+    {
+      "PutRequest": {
+        "Item": {
+          "product_id": {
+            "N": "6"
+          },
+          "product_name": {
+            "S": "Strawberry Tart"
+          },
+          "description": {
+            "S": "Made with fresh ripe strawberries and a delicious whipped cream"
+          },
+          "price": {
+            "N": "3.50"
+          },
+          "product_group": {
+            "S": "Pastries"
+          },
+          "product_group_number": {
+            "N": "1"
+          },
+          "image_url": {
+            "S": "images/Strawberry-Tarts.jpg"
+          }
+        }
+      }
+    },
+    {
+      "PutRequest": {
+        "Item": {
+          "product_id": {
+            "N": "7"
+          },
+          "product_name": {
+            "S": "Coffee"
+          },
+          "description": {
+            "S": "Freshly-ground black or blended Columbian coffee"
+          },
+          "price": {
+            "N": "3.00"
+          },
+          "product_group": {
+            "S": "Drinks"
+          },
+          "product_group_number": {
+            "N": "2"
+          },
+          "image_url": {
+            "S": "images/Coffee.jpg"
+          }
+        }
+      }
+    },
+    {
+      "PutRequest": {
+        "Item": {
+          "product_id": {
+            "N": "8"
+          },
+          "product_name": {
+            "S": "Hot Chocolate"
+          },
+          "description": {
+            "S": "Rich and creamy, and made with real chocolate"
+          },
+          "price": {
+            "N": "3.00"
+          },
+          "product_group": {
+            "S": "Drinks"
+          },
+          "product_group_number": {
+            "N": "2"
+          },
+          "image_url": {
+            "S": "images/Cup-of-Hot-Chocolate.jpg"
+          }
+        }
+      }
+    },
+    {
+      "PutRequest": {
+        "Item": {
+          "product_id": {
+            "N": "9"
+          },
+          "product_name": {
+            "S": "Latte"
+          },
+          "description": {
+            "S": "Offered hot or cold and in various delicious flavors"
+          },
+          "price": {
+            "N": "3.50"
+          },
+          "product_group": {
+            "S": "Drinks"
+          },
+          "product_group_number": {
+            "N": "2"
+          },
+          "image_url": {
+            "S": "images/Latte.jpg"
+          }
+        }
+      }
+    }
+  ]
+}

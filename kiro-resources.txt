@@ -1,0 +1,53 @@
+cafe-sl-kiro serverless build - resources created
+Region: us-east-1
+Account: ********3132 (masked; last 4 = 3132)
+Build date: 2026-12-14
+
+DynamoDB tables
+  cafe-sl-kiro-products
+    ARN: arn:aws:dynamodb:us-east-1:859142233132:table/cafe-sl-kiro-products
+    TableId: c887f2c7-2340-47ac-8dbb-9e64faceb294
+    Key: product_id (N, HASH) | Billing: PAY_PER_REQUEST | Items: 9
+  cafe-sl-kiro-orders
+    ARN: arn:aws:dynamodb:us-east-1:859142233132:table/cafe-sl-kiro-orders
+    TableId: 8eecc363-c8bb-45f2-850c-5ad9d28a267f
+    Key: order_id (S, HASH) | Billing: PAY_PER_REQUEST
+
+IAM
+  Role: cafe-sl-kiro-lambda-role
+    ARN: arn:aws:iam::859142233132:role/cafe-sl-kiro-lambda-role
+    Trust: lambda.amazonaws.com
+    Attached managed policy: arn:aws:iam::aws:policy/service-role/AWSLambdaBasicExecutionRole
+    Inline policy: cafe-sl-kiro-dynamodb-access
+      (GetItem, PutItem, Scan, Query on cafe-sl-kiro-products and cafe-sl-kiro-orders only)
+
+Lambda
+  Function: cafe-sl-kiro-app
+    ARN: arn:aws:lambda:us-east-1:859142233132:function:cafe-sl-kiro-app
+    Runtime: python3.13 | Arch: arm64 | Handler: lambda_function.lambda_handler
+    Memory: 256 MB | Timeout: 10 s | VPC: none | Function URL: none
+    Env: PRODUCTS_TABLE=cafe-sl-kiro-products, ORDERS_TABLE=cafe-sl-kiro-orders,
+         CURRENCY=$, TIME_ZONE=America/Chicago, SHOW_SERVER_INFO=true
+    Resource-based permission statement id: cafe-sl-kiro-apigw-invoke
+  Log group: /aws/lambda/cafe-sl-kiro-app
+
+API Gateway (HTTP API)
+  API: cafe-sl-kiro-api
+    ApiId: l7c04erfj1
+    Endpoint (Invoke URL): https://l7c04erfj1.execute-api.us-east-1.amazonaws.com
+    Protocol: HTTP
+  Integration: 40o7cxm (AWS_PROXY, payload format 2.0 -> cafe-sl-kiro-app)
+  Routes:
+    GET /              -> jjuy5c7
+    GET /menu          -> dr8idjt
+    POST /order        -> yewilus
+    GET /orders        -> f27pw7g
+    GET /images/{file} -> jgug6fa
+  Stage: $default (auto-deploy enabled)
+
+Local files created in ~/cafe-sl
+  products-kiro.json              (top-level key renamed to cafe-sl-kiro-products)
+  trust-policy-kiro.json
+  cafe-sl-kiro-dynamodb-access.json
+  kiro-build-log.md
+  kiro-resources.txt

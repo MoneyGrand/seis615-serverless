@@ -1,0 +1,14 @@
+{
+  "Version": "2012-10-17",
+  "Statement": [
+    {
+      "Sid": "CafeSlKiroTablesOnly",
+      "Effect": "Allow",
+      "Action": ["dynamodb:GetItem", "dynamodb:PutItem", "dynamodb:Scan", "dynamodb:Query"],
+      "Resource": [
+        "arn:aws:dynamodb:us-east-1:859142233132:table/cafe-sl-kiro-products",
+        "arn:aws:dynamodb:us-east-1:859142233132:table/cafe-sl-kiro-orders"
+      ]
+    }
+  ]
+}
